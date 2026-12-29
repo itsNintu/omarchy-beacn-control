@@ -8,11 +8,17 @@ Mix app audio on a BEACN Mix and tune a BEACN Mic from the Omarchy bar.
 
 - Omarchy 4.6 or newer
 - A BEACN Mix (`33ae:0004`) or BEACN Mic (`33ae:0001`). Mix Create and Studio are not supported.
-- The [BEACN Control](https://github.com/itsNintu/beacn-control) app, 0.2.1 or newer. This plugin is its bar panel and runs the app's `beacnctl` command. The app is a separate Arch package, and installing it asks for your administrator password.
+- The [BEACN Control](https://github.com/itsNintu/beacn-control) app, 0.2.2 or newer. This plugin is its bar panel and runs the app's `beacnctl` command. The app is a separate Arch package, and installing it asks for your administrator password.
 
 ## Install
 
-1. [Install the BEACN Control app](https://github.com/itsNintu/beacn-control#install). When its guide reaches the setup step, run `beacn-setup --no-bar` so the app leaves the bar to this plugin.
+1. Get the BEACN Control app, version 0.2.2, which this version of the plugin was tested with. Download [the package](https://github.com/itsNintu/beacn-control/releases/download/v0.2.2/beacn-control-0.2.2-1-x86_64.pkg.tar.zst) and check it before you install it:
+
+   ```sh
+   echo "1843cc98c9cd8a75cbb74a725527fda70571b2882d34058228b6e2052a21410a  beacn-control-0.2.2-1-x86_64.pkg.tar.zst" | sha256sum --check
+   ```
+
+   Then follow the app's [install guide](https://github.com/itsNintu/beacn-control/tree/v0.2.2#install). When it reaches the setup step, run `beacn-setup --no-bar` so the app leaves the bar to this plugin. To build the app yourself, use commit [`7bc83f62081a5f476d1652622493e432246e7f7b`](https://github.com/itsNintu/beacn-control/tree/7bc83f62081a5f476d1652622493e432246e7f7b), the one the package was made from.
 2. Add the plugin:
 
    ```sh
